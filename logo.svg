@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <!-- Background circle with gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e40af;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#93c5fd;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <circle cx="100" cy="100" r="98" fill="url(#bgGradient)"/>
+
+  <!-- GTM Strategy Icon - Abstract growth chart with arrow -->
+  <g transform="translate(100, 100)">
+    <!-- Chart bars -->
+    <rect x="-35" y="15" width="12" height="30" rx="2" fill="url(#iconGradient)" opacity="0.6"/>
+    <rect x="-12" y="5" width="12" height="40" rx="2" fill="url(#iconGradient)" opacity="0.8"/>
+    <rect x="11" y="-15" width="12" height="60" rx="2" fill="url(#iconGradient)"/>
+
+    <!-- Upward arrow indicating growth -->
+    <path d="M 40 -20 L 50 -10 L 42 -10 L 42 10 L 38 10 L 38 -10 L 30 -10 Z"
+          fill="white"
+          stroke="white"
+          stroke-width="2"/>
+
+    <!-- Connection dots -->
+    <circle cx="-29" cy="5" r="3" fill="white" opacity="0.9"/>
+    <circle cx="-6" cy="-5" r="3" fill="white" opacity="0.9"/>
+    <circle cx="17" cy="-25" r="3" fill="white" opacity="0.9"/>
+
+    <!-- GTM Text -->
+    <text x="0" y="50"
+          font-family="Arial, sans-serif"
+          font-size="24"
+          font-weight="bold"
+          fill="white"
+          text-anchor="middle">GTM</text>
+  </g>
+
+  <!-- Outer ring -->
+  <circle cx="100" cy="100" r="95" fill="none" stroke="white" stroke-width="2" opacity="0.3"/>
+</svg>
